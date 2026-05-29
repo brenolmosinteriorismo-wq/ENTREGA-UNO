@@ -1,0 +1,67 @@
+h1 {
+  font-family: "Bevan", serif;
+  font-weight: 300;
+  font-style: normal; 
+  text-align:center;
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif; 
+    color: #0000FF;                                       
+    font-style: normal;                                    
+    font-size: 20px;                                    
+    margin-top: 20px;
+   text-align:center;
+}
+
+p {
+    font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;    
+  
+}
+
+img {
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin-top: 20px;
+   
+}
+body {
+        font-family: "Elms Sans", sans-serif;
+    background-color: #EDE8D0; 
+    color: black; 
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased; /* Corregido el guion que faltaba */
+    -moz-osx-font-smoothing: grayscale;  /* Corregido el guion que faltaba */
+    font-size: 18px;
+    line-height: 1.6; 
+    letter-spacing: 0.3px;
+    margin: 0;
+    padding: 40px;
+display: flex;
+    flex-direction: column;   
+    align-items: center;       
+    justify-content: center;   
+    min-height: 100vh;         
+    box-sizing: border-box;
+}
+
+body img {
+    max-width: 100%;          
+    height: auto;              
+    margin: 20px auto;         
+        width: 600px;              
+}
+
+
+body p {
+  
+   max-width: 650px;       
+    width: 100%;
+    text-align: center;      
+}
